@@ -1,0 +1,10 @@
+flask
+flask-sse
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+shap
+python-dotenv
+databricks-sql-connector
