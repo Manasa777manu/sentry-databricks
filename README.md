@@ -62,3 +62,13 @@ app.py                            → Flask/SSE API, scores incoming transaction
 ## Dataset
 Uses the public Kaggle "Credit Card Fraud Detection" dataset (or any similar
 public transaction dataset). Not included in this repo — download separately.
+
+## Results
+
+Trained XGBoost + SMOTE model on Databricks Delta table (284,807 transactions):
+
+- ROC-AUC: 0.9826
+- Fraud recall: 0.86
+- Fraud precision: 0.80
+
+Model and training pipeline run entirely on Databricks — see notebooks/ for the code.
